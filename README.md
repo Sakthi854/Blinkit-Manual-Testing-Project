@@ -185,5 +185,5 @@ This project helped strengthen practical knowledge of:
 
 B.Tech Information Technology
 
-Manual Testing | SQL | Core Java | Selenium (Learning)
+Manual Testing | SQL | Core Java | Selenium 
 
